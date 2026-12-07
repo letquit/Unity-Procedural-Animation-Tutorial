@@ -1,0 +1,5 @@
+{
+    "name": "ProceduralAnimation.PlayModeTests",
+    "references": ["ProceduralAnimation", "Unity.InputSystem"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

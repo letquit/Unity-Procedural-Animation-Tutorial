@@ -1,0 +1,6 @@
+{
+    "name": "ProceduralAnimation.EditModeTests",
+    "references": ["ProceduralAnimation"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}

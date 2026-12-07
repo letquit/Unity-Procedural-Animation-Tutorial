@@ -1,0 +1,5 @@
+{
+    "name": "ProceduralAnimation",
+    "rootNamespace": "ProceduralAnimation",
+    "references": ["Unity.InputSystem"]
+}
